@@ -7,7 +7,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 // IMPORTANT: Use Cloudflare Tunnel URL (NOT Cloudflare Pages URL)
 // App install ke baad Settings me URL set karo (tunnel window se copy karke)
 // Example: https://xxxx.trycloudflare.com
-const DEFAULT_SERVER_URL = 'https://fate-investigators-acrylic-ambient.trycloudflare.com'; // Settings me update karo
+// Server URL - Update this after deploying to Render
+// After deployment, replace with: https://phone-remote-server.onrender.com
+const DEFAULT_SERVER_URL = 'https://phone-remote-server.onrender.com';
 
 let socket = null;
 let connectionCallback = null;

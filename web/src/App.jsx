@@ -6,7 +6,9 @@ import './App.css';
 // IMPORTANT: Use Cloudflare Tunnel URL (NOT Cloudflare Pages URL)
 // For local: 'http://localhost:3000'
 // For production: Use your Cloudflare Tunnel URL (e.g., https://xxxx.trycloudflare.com)
-const SERVER_URL = process.env.VITE_SERVER_URL || 'https://fate-investigators-acrylic-ambient.trycloudflare.com'; // Replace with your tunnel URL
+// Server URL - Update this after deploying to Render
+// After deployment, replace with: https://phone-remote-server.onrender.com
+const SERVER_URL = process.env.VITE_SERVER_URL || 'https://phone-remote-server.onrender.com';
 
 function App() {
   const [socket, setSocket] = useState(null);
