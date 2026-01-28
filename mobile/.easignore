@@ -1,0 +1,26 @@
+node_modules/
+.expo/
+.expo-shared/
+*.log
+*.pem
+*.p12
+*.key
+*.mobileprovision
+.DS_Store
+dist/
+build/
+*.zip
+*.tar.gz
+# android/ - Keep for EAS build
+# ios/ - Keep for EAS build
+.git/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

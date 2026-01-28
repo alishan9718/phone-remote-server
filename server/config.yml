@@ -1,0 +1,8 @@
+tunnel: phone-remote-server
+credentials-file: C:\apk\server\.cloudflared\xxxx-xxxx-xxxx.json
+
+ingress:
+  - hostname: phone-remote-server.yourdomain.com
+    service: http://localhost:3000
+  - service: http_status:404
+

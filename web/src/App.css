@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.header {
+  background: #2d2d2d;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #444;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 80px);
+}
+
+.sidebar {
+  width: 300px;
+  background: #252525;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 2px solid #444;
+}
+
+.device-card {
+  background: #333;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.device-card:hover {
+  background: #3a3a3a;
+}
+
+.device-card.selected {
+  background: #0066cc;
+  border: 2px solid #0088ff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.controls button {
+  padding: 10px 20px;
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.controls button:hover {
+  background: #0088ff;
+}
+
+.screen-viewer {
+  background: #252525;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.screen-viewer img {
+  max-width: 100%;
+  border: 2px solid #444;
+  border-radius: 5px;
+}
+
+.activity-log, .file-list {
+  background: #252525;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.log-container, .files-container {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.log-entry {
+  background: #1a1a1a;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #1a1a1a;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 5px 5px 0 0;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.tabs button:hover {
+  background: #3a3a3a;
+}
+
+.tabs button.active {
+  background: #0066cc;
+  border-bottom: 2px solid #0066cc;
+}
+
+.passwords-section {
+  background: #252525;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.password-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.password-filters button {
+  padding: 8px 16px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.password-filters button:hover {
+  background: #3a3a3a;
+}
+
+.passwords-container {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.password-item {
+  background: #1a1a1a;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+  transition: all 0.3s;
+}
+
+.password-item:hover {
+  background: #222;
+  transform: translateX(5px);
+}
+
+.password-filters button.active {
+  background: #0066cc !important;
+  font-weight: bold;
+}
+
